@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+inputs/
+runs/
+config/*.local.json
+*.trr
+*.xtc
+*.cpt
+*.tpr
+*.edr
+# Do not add local credentials or unreviewed files.
+.env

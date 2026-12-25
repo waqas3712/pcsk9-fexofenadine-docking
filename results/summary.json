@@ -1,0 +1,48 @@
+{
+  "source_sha256": {
+    "rmsd.xvg": "fd01349981890ddfeabed6e3033420328d05d55a2304f550671b6bfef487d3f7",
+    "rmsf.xvg": "9584d4d533733b2325766aa7edaf8a8538fc7b10409d1b87073229b2af1f0274",
+    "hbonds.xvg": "69ca9eae35abdfa40ba2bd610d952fb671625c97a077a1b255d48e843e0eb080"
+  },
+  "metrics": [
+    {
+      "metric": "Backbone RMSD",
+      "unit": "nm",
+      "rows": 201,
+      "x_start": 0.0,
+      "x_end": 2.0,
+      "mean": 0.15546522786069653,
+      "min": 1e-07,
+      "max": 0.1934536,
+      "sample_sd": 0.0192655063287244
+    },
+    {
+      "metric": "Per-residue RMSF",
+      "unit": "nm",
+      "rows": 573,
+      "x_start": 61.0,
+      "x_end": 682.0,
+      "mean": 0.0702783595113438,
+      "min": 0.0376,
+      "max": 0.2152,
+      "sample_sd": 0.026445481313817614
+    },
+    {
+      "metric": "Reported H-bond count",
+      "unit": "count",
+      "rows": 201,
+      "x_start": 0.0,
+      "x_end": 2000.0,
+      "mean": 3.5870646766169156,
+      "min": 2.0,
+      "max": 5.0,
+      "sample_sd": 0.8207507787361642
+    }
+  ],
+  "hydrogen_bond_diagnostic": {
+    "frames_where_hbonds_exceed_reported_pairs": 60,
+    "group_selection_known": false,
+    "caution": "The H-bond group selection and pair-count definitions are not independently recoverable from the supplied files. Interpret the first count series only as reported; do not infer specific residue contacts. The second series is retained verbatim, not treated as a validation control."
+  },
+  "scope": "Descriptive statistics of supplied exported columns; no rerun of trajectory analysis."
+}

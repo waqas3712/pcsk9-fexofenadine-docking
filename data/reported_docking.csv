@@ -1,0 +1,4 @@
+rank,ligand,reported_vina_score_kcal_mol,reported_static_hbond_count,reported_interacting_residues,provenance
+1,Fexofenadine,-10.36,1,"ASP374; TRP363; SER153; ARG194",Submitted revised report
+2,Glipizide,-9.847,5,"ARG357; CYS358; ILE416; PRO331",Submitted revised report
+3,Glyburide,-9.754,7,"ARG357; CYS358; THR335; PRO331",Submitted revised report

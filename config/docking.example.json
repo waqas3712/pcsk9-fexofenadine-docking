@@ -1,0 +1,11 @@
+{
+  "receptor": "inputs/receptor.pdbqt",
+  "ligand": "inputs/ligand.pdbqt",
+  "center": [null, null, null],
+  "size": [null, null, null],
+  "exhaustiveness": 32,
+  "num_modes": 9,
+  "energy_range": 3.0,
+  "seeds": [2026, 2027, 2028],
+  "cpu": null
+}
